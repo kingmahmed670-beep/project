@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - MovieHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Paste full navbar here -->
+<nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-film"></i>
+                <span>MovieHub</span>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="top.html" class="nav-link">Top</a>
+                <a href="watch.html" class="nav-link">Watch</a>
+                <a href="favorites.html" class="nav-link">Favorites</a>
+                <a href="ratings.html" class="nav-link">Ratings</a>
+              <a href="movies.html" class="nav-link">Movies</a>
+                <a href="download.html" class="nav-link">Download</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="Search movies & series...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <button class="login-btn">Sign In</button>
+            </div>
+        </div>
+    </nav>
+    <div style="height: 100px;"></div>
+
+    <div class="section" style="max-width:800px; margin:40px auto;">
+        <h1>Contact Us</h1>
+        <p style="margin:20px 0 40px; font-size:1.2rem; color:var(--text-secondary);">Have questions? We'd love to hear from you.</p>
+
+        <div style="background:var(--card-bg); padding:40px; border-radius:16px;">
+            <form id="contact-form">
+                <div style="margin-bottom:20px;">
+                    <label>Name</label><br>
+                    <input type="text" id="name" required style="width:100%; padding:14px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text);">
+                </div>
+                <div style="margin-bottom:20px;">
+                    <label>Email</label><br>
+                    <input type="email" id="email" required style="width:100%; padding:14px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text);">
+                </div>
+                <div style="margin-bottom:20px;">
+                    <label>Message</label><br>
+                    <textarea id="message" rows="6" required style="width:100%; padding:14px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); resize:vertical;"></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width:100%; padding:16px; font-size:1.1rem;">Send Message</button>
+            </form>
+        </div>
+
+        <div style="margin-top:60px; text-align:center;">
+            <p style="font-size:1.3rem;">Or call us directly:</p>
+            <p style="font-size:2rem; color:var(--primary); font-weight:700;">+20 123 456 7890</p>
+        </div>
+    </div>
+
+    <!-- Paste full footer here -->
+   <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="logo">
+                    <i class="fas fa-film"></i>
+                    <span>MovieHub</span>
+                </div>
+                <p>© 2026 MovieHub. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="top.html">Top Charts</a>
+                <a href="watch.html">Watch</a>
+                <a href="favorites.html">Favorites</a>
+                <a href="ratings.html">Ratings</a>
+                <a href="awards.html">Awards</a>
+                <a href="download.html">Download</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you! Your message has been sent successfully.');
+            this.reset();
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
